@@ -1,0 +1,7 @@
+id: gemini_thought_fix
+name: Gemini 3+ 思考与工具签名修复
+version: "1.0.0"
+api_version: 1
+entrypoint: plugin:create_plugin
+description: 修复 PawzoChat 0.2.3/0.2.4 使用 Google 官方 API Key 调用 Gemini 3/3.8/4+ 时，工具调用丢失 thought_signature 导致 HTTP 400 及思考摘要泄漏到正文/语音的问题；升级到已修复的新版宿主后自动跳过。
+author: qiushendamowang
